@@ -1,0 +1,22 @@
+# Data, runs, logs, checkpoints — never committed
+data/
+runs/
+logs/
+*.pt
+*.pth
+*.safetensors
+checkpoints/
+
+# HF cache if it lands here
+.cache/
+hf_cache/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Env
+env/*.log
